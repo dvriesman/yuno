@@ -1,0 +1,33 @@
+{
+  "name": "Optimize NG cards + KE mobile money",
+  "rules": [
+    {
+      "if": {
+        "country": "Nigeria",
+        "payment_method": "Card"
+      },
+      "route_to": "PanAfrica Gateway",
+      "fallback": [
+        "Processor A"
+      ]
+    },
+    {
+      "if": {
+        "country": "Kenya",
+        "payment_method": "Mobile Money"
+      },
+      "route_to": "Kola Pay",
+      "fallback": [
+        "Processor A"
+      ]
+    },
+    {
+      "if": {
+        "country": "Ghana",
+        "payment_method": "Mobile Money"
+      },
+      "route_to": "Kola Pay"
+    }
+  ],
+  "default_processor": null
+}
